@@ -1,0 +1,91 @@
+{
+  "schema": "CN_PUBLISHER_LITE_V2_RELEASE/1",
+  "release_id": "V2_BOOTSTRAP_FROM_V1_CF5D1087_20261128",
+  "repository": "Khaduyadv/Dashboard-thuno-v2",
+  "branch": "main",
+  "pages_url": "https://khaduyadv.github.io/Dashboard-thuno-v2/",
+  "expected_predecessor_head": "d896377425f12982dd6706ebd81afe3dc113e97e",
+  "owner_approval": "REQUIRED_FOR_THIS_EXACT_MANIFEST_AND_WRITE_SET",
+  "write_set": [
+    "COMPOSITE_DASHBOARD_RELEASE_MANIFEST.json",
+    "index.html",
+    "md-operational-result-v1.json",
+    "payment-ui.css",
+    "styles.css"
+  ],
+  "classification": "OPERATIONAL_PARTIAL_VERIFIED",
+  "release_ready": false,
+  "certificate_status": "NOT_NEW_ACTUAL_CERTIFICATE",
+  "sap_report_as_of": "NOT_PROVEN",
+  "kpi_period": "2026-11",
+  "assignment_effective_date": "2026-11-18",
+  "source_provenance": {
+    "data_repository": "Khaduyadv/Dashboard-thuno",
+    "data_commit": "cf5d108747625ba5faaa87dd6fe6074264a51a2f",
+    "data_path": "md-operational-result-v1.json",
+    "data_file_sha256": "1e3dd7239216265e74059188d3a588df14153e77503e230a13471a260aea7703",
+    "v1_manifest_sha256": "3b413a7c5eaaa12c5d533429dcaf887d97470967c681c2537e6a246022565606",
+    "source_sha256": {
+      "sap_export": "4002fa8d63040b85a8364fc40e79bb36604d6e669bc28d0e1723fa17f4db2770",
+      "md_base": "a9e8386e2026370094898ae4a04cb23f2e186688bdce675f90a98d0c85691478",
+      "md_result": "d82438a008e8e458e88bb757e798349a5913274b9a87542cb5bcde71210996d3",
+      "assignment": "ec1cd96b180a0088981ad8765a011062963046b8b41440ff5ceba33432d955f5"
+    },
+    "ui_staging_commit": "5dabd2abdabd49a1f74506c689734c7c8773dfb8",
+    "ui_staging_index_sha256": "730b8942704a95447cdb7ecb2ccee97736d2e700dd6569b9a2b14fc03b9e6d7c"
+  },
+  "totals_vnd": {
+    "kpi": "7789340525.8220415",
+    "actual": "2986793225",
+    "ps_debt": "3575029029",
+    "ps_collected": "2701484001",
+    "shortfall": "4802547300.822043"
+  },
+  "assignment_reconciliation": {
+    "listed_shop_rows": 620,
+    "mapped_shop_ids": 619,
+    "cbld": 3,
+    "cskh": 8,
+    "unmatched_shop_ids": [
+      "Quảng trường Venice"
+    ]
+  },
+  "display_projection": {
+    "source_payload_is_byte_identical_artifact": true,
+    "unassigned_shop_rows": 1,
+    "null_assignment_labels": "Rendered as CHƯA GÁN in UI only; no staff assignment is inferred.",
+    "financial_values_changed": false
+  },
+  "payment": {
+    "state": "DISABLED_IN_THIS_RELEASE",
+    "production_endpoint_configured": false,
+    "staging_endpoint_present": false,
+    "customer_reported_is_actual": false,
+    "reason": "Production Payment API/authorization has not passed final UI-to-production E2E; no browser write controls are shipped.",
+    "preserved_production_history": "READ_ONLY_PREFLIGHT_COUNTS_ONLY; no Payment rows changed."
+  },
+  "supabase": {
+    "project": "aniuuzfacpvpgiotikik",
+    "this_release_has_no_database_or_edge_write": true,
+    "five_rls_disabled_tables": "private schemas with no anon/authenticated schema usage or table grants at preflight; no browser route included"
+  },
+  "ui_preservation": {
+    "baseline_commit": "5dabd2abdabd49a1f74506c689734c7c8773dfb8",
+    "layout_css_preserved_from_commit": true,
+    "responsive_interaction_ids_preserved": true,
+    "allowed_changes": [
+      "Operational V1 data payload",
+      "source/as-of disclosures",
+      "Payment panel changed to disabled status",
+      "null-safe snapshot date handling"
+    ],
+    "staging_payment_calls_removed": true
+  },
+  "file_sha256": {
+    "index.html": "12f5f8205450667028ca1d416194f3e3d98d0558b295391bc758a51096bbd07b",
+    "md-operational-result-v1.json": "1e3dd7239216265e74059188d3a588df14153e77503e230a13471a260aea7703",
+    "payment-ui.css": "82962ba29ba56190fab58369ab2dbb0b60f9f6be601e4e9c8c132bca1f7a7c05",
+    "styles.css": "f2e4843ee3c7e83794697566862f124d52b6d9a3b3c5aef45e7eb3b5be8d4294"
+  },
+  "generated_at_utc": "2026-11-28T14:37:21.351Z"
+}
